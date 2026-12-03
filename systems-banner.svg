@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 320" width="1100" height="320" role="img" aria-labelledby="title desc">
+<title id="title">Utkarsh · Backend and distributed systems</title>
+<desc id="desc">Three isometric server stacks connected by green packet paths on a midnight-blue field.</desc>
+<defs>
+  <linearGradient id="bg" x2="1" y2="0.5"><stop stop-color="#0d172c"/><stop offset="1" stop-color="#11273b"/></linearGradient>
+  <pattern id="grid" width="52" height="30" patternUnits="userSpaceOnUse"><path d="M0 0l52 30m0-30L0 30" fill="none" stroke="#86bfbe" stroke-opacity=".13" stroke-width=".8"/></pattern>
+  <linearGradient id="fade"><stop offset=".35" stop-color="black"/><stop offset=".7" stop-color="white"/></linearGradient>
+  <mask id="right"><rect width="1100" height="320" fill="url(#fade)"/></mask>
+  <clipPath id="card"><rect width="1100" height="320" rx="17"/></clipPath>
+</defs>
+<g clip-path="url(#card)"><rect width="1100" height="320" fill="url(#bg)"/><rect width="1100" height="320" fill="url(#grid)" mask="url(#right)"/>
+<g fill="none" stroke="#75f2cc" stroke-linejoin="round">
+<path d="m673 214 122 70 139-80 M795 284v-39l41-24v-72 M836 221l-70-40v-27" stroke-width="2.2"/><path d="m673 221 122 70 139-80" opacity=".35"/></g>
+<g transform="translate(836 130)"><path d="M-48 0 0 27 48 0 0-27Z" fill="#8bc8ee" stroke="#a4e9ed" stroke-width=".9"/><path d="M-48 0 0 27v12l-48-27Z" fill="#27667a"/><path d="m0 27 48-27v12L0 39Z" fill="#164157"/><path d="m-40 9 19 11" stroke="#84e9df" stroke-width="2"/><circle cx="36" cy="13" r="1.7" fill="#a6ffae"/></g>
+<g transform="translate(836 113)"><path d="M-48 0 0 27 48 0 0-27Z" fill="#8bc8ee" stroke="#a4e9ed" stroke-width=".9"/><path d="M-48 0 0 27v12l-48-27Z" fill="#27667a"/><path d="m0 27 48-27v12L0 39Z" fill="#164157"/><path d="m-40 9 19 11" stroke="#84e9df" stroke-width="2"/><circle cx="36" cy="13" r="1.7" fill="#a6ffae"/></g>
+<g transform="translate(836 96)"><path d="M-48 0 0 27 48 0 0-27Z" fill="#8bc8ee" stroke="#a4e9ed" stroke-width=".9"/><path d="M-48 0 0 27v12l-48-27Z" fill="#27667a"/><path d="m0 27 48-27v12L0 39Z" fill="#164157"/><path d="m-40 9 19 11" stroke="#84e9df" stroke-width="2"/><circle cx="36" cy="13" r="1.7" fill="#a6ffae"/></g>
+<g transform="translate(836 79)"><path d="M-48 0 0 27 48 0 0-27Z" fill="#8bc8ee" stroke="#a4e9ed" stroke-width=".9"/><path d="M-48 0 0 27v12l-48-27Z" fill="#27667a"/><path d="m0 27 48-27v12L0 39Z" fill="#164157"/><path d="m-40 9 19 11" stroke="#84e9df" stroke-width="2"/><circle cx="36" cy="13" r="1.7" fill="#a6ffae"/></g>
+<path d="m816 79 20-11 20 11-20 11Z" fill="none" stroke="#234b63" stroke-width="2"/>
+<g transform="translate(673 195)"><path d="M-48 0 0 27 48 0 0-27Z" fill="#83e3d1" stroke="#a4e9ed" stroke-width=".9"/><path d="M-48 0 0 27v12l-48-27Z" fill="#27667a"/><path d="m0 27 48-27v12L0 39Z" fill="#164157"/><path d="m-40 9 19 11" stroke="#84e9df" stroke-width="2"/><circle cx="36" cy="13" r="1.7" fill="#a6ffae"/></g>
+<g transform="translate(673 178)"><path d="M-48 0 0 27 48 0 0-27Z" fill="#83e3d1" stroke="#a4e9ed" stroke-width=".9"/><path d="M-48 0 0 27v12l-48-27Z" fill="#27667a"/><path d="m0 27 48-27v12L0 39Z" fill="#164157"/><path d="m-40 9 19 11" stroke="#84e9df" stroke-width="2"/><circle cx="36" cy="13" r="1.7" fill="#a6ffae"/></g>
+<path d="m653 178 20-11 20 11-20 11Z" fill="none" stroke="#234b63" stroke-width="2"/>
+<g transform="translate(934 184)"><path d="M-48 0 0 27 48 0 0-27Z" fill="#a5d6fc" stroke="#a4e9ed" stroke-width=".9"/><path d="M-48 0 0 27v12l-48-27Z" fill="#27667a"/><path d="m0 27 48-27v12L0 39Z" fill="#164157"/><path d="m-40 9 19 11" stroke="#84e9df" stroke-width="2"/><circle cx="36" cy="13" r="1.7" fill="#a6ffae"/></g>
+<g transform="translate(934 167)"><path d="M-48 0 0 27 48 0 0-27Z" fill="#a5d6fc" stroke="#a4e9ed" stroke-width=".9"/><path d="M-48 0 0 27v12l-48-27Z" fill="#27667a"/><path d="m0 27 48-27v12L0 39Z" fill="#164157"/><path d="m-40 9 19 11" stroke="#84e9df" stroke-width="2"/><circle cx="36" cy="13" r="1.7" fill="#a6ffae"/></g>
+<g transform="translate(934 150)"><path d="M-48 0 0 27 48 0 0-27Z" fill="#a5d6fc" stroke="#a4e9ed" stroke-width=".9"/><path d="M-48 0 0 27v12l-48-27Z" fill="#27667a"/><path d="m0 27 48-27v12L0 39Z" fill="#164157"/><path d="m-40 9 19 11" stroke="#84e9df" stroke-width="2"/><circle cx="36" cy="13" r="1.7" fill="#a6ffae"/></g>
+<path d="m914 150 20-11 20 11-20 11Z" fill="none" stroke="#234b63" stroke-width="2"/>
+<path d="m722 241 5-3 5 3-5 3Zm150-1 5-3 5 3-5 3Z" fill="#c7ffb1"/>
+<g font-family="Helvetica Neue,Arial,sans-serif"><text x="52" y="88" fill="#8de1cb" font-family="Menlo,monospace" font-size="15" letter-spacing="2">GITHUB / UTKARSH636</text><text x="48" y="178" fill="#f4f7ff" font-size="86" font-weight="700" letter-spacing="-4">Utkarsh</text><text x="53" y="230" fill="#cedeea" font-size="24">Backend engineering</text><text x="53" y="263" fill="#cedeea" font-size="24">Distributed systems</text></g></g></svg>
